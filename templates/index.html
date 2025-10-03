@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Тест памяти</title>
+  <script src="/static/script.js" defer></script>
+  <style>
+    body {
+      font-family: sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      background: #f3f3f3;
+    }
+    #app {
+      background: white;
+      padding: 20px;
+      border-radius: 20px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+      width: 400px;
+      text-align: center;
+    }
+    .hidden { display: none; }
+    .digits {
+      font-size: 2rem;
+      margin: 20px 0;
+      word-wrap: break-word;
+      opacity: 1;
+    }
+    input {
+      width: 100%;
+      padding: 10px;
+      font-size: 1.2rem;
+      text-align: center;
+      margin: 10px 0;
+    }
+    button {
+      padding: 10px 20px;
+      background: #4CAF50;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      margin: 5px;
+    }
+    #progress-container {
+      width: 100%;
+      height: 10px;
+      background: #ddd;
+      border-radius: 5px;
+      margin-top: 10px;
+    }
+    #progress-bar {
+      width: 0%;
+      height: 100%;
+      background: #4CAF50;
+      border-radius: 5px;
+      transition: width 0.1s linear;
+    }
+    #timer {
+      font-size: 1.5rem;
+      margin: 10px 0;
+    }
+
+    /* ===== Экстремальные шрифты ===== */
+  /* ===== Экстремальные шрифты ===== */
+    @font-face {
+      font-family: 'Kill The Noise Cyrillic';
+      src: url('/static/fonts/Kill The Noise.otf') format('truetype');
+    }
+    @font-face {
+      font-family: 'Kvitka SP';
+      src: url('/static/fonts/skyheights-mono.ttf') format('truetype');
+    }
+    @font-face {
+      font-family: 'Fasol SP';
+      src: url('/static/fonts/BulbasaurSP.otf') format('truetype');
+    }
+    @font-face {
+      font-family: 'AlphabetLoreFont-Regular';
+      src: url('/static/fonts/AlphabetLoreFont-Regular.otf') format('truetype');
+    }
+    @font-face {
+      font-family: 'Deadline';
+      src: url('/static/fonts/Deadline Mac_0.otf') format('truetype');
+    }
+  </style>
+</head>
+<body>
+  <div id="app">
+    <h1>Тест памяти</h1>
+    <div id="nameStage">
+      <input id="userName" placeholder="Введите ваше имя">
+      <button id="startBtn">Начать</button>
+    </div>
+    <div id="stage" class="hidden"></div>
+    <div id="timer"></div>
+    <div id="progress-container">
+      <div id="progress-bar"></div>
+    </div>
+  </div>
+</body>
+</html>
