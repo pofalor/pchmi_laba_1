@@ -50,10 +50,9 @@ def random_digit():
         "digit": str(random.randint(0, 9))
     })
 
-
 # ===== Приём и сохранение результатов =====
-@app.route("/submit_results", methods=["POST"])
-def submit_results():
+@app.route("/save_results", methods=["POST"])
+def save_results():
     data = request.json
     print("Результаты пользователя:", data)
 
@@ -68,7 +67,7 @@ def submit_results():
     with open(file_path, "w", encoding="utf-8") as f:
         f.write(txt_content)
 
-    return jsonify({"status": "ok", "message": "Результаты сохранены на сервере"})
+    return jsonify({"status": "ok", "message": f"Результаты сохранены: {file_path}"})
 
 
 # ===== Запуск сервера =====
